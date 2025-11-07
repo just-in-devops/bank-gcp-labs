@@ -1,2 +1,4 @@
-# bank-gcp-labs
-20 year banking veteran -> fresh GCP triple certs -> £800/day proof
+# just-in-devops - Bank-Grade GCP Labs
+20 years Banking + GCP Architect | Security | ML Engineer
+Target: Rewarding contracts from Jan 2026
+Week 1 - Sandbox Zero complete ✅
